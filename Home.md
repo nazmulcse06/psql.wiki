@@ -72,3 +72,12 @@ where extname = 'dblink'
 
 SELECT dblink_connect('myconn'
            ,'dbname=amigos port=5432 host=192.168.122.21 user=postgres password=postgres');
+
+
+Install:
+
+https://github.com/httvhutceoscop/tutorials/blob/master/%5BPostgreSQL%5D%20Guide%20to%20install%20and%20use%20dblink%20in%20postgreSQL.md
+
+https://dbeaver.io/download/
+
+
