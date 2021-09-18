@@ -81,3 +81,10 @@ https://github.com/httvhutceoscop/tutorials/blob/master/%5BPostgreSQL%5D%20Guide
 https://dbeaver.io/download/
 
 
+
+select first_name ,last_name, siem2.man.sid, siem2.sd_mapping.did from  siem2.man  
+inner join siem2.sd_mapping on man.sid=sd_mapping.sid
+
+
+
+
