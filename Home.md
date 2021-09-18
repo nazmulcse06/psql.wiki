@@ -85,6 +85,20 @@ https://dbeaver.io/download/
 select first_name ,last_name, siem2.man.sid, siem2.sd_mapping.did from  siem2.man  
 inner join siem2.sd_mapping on man.sid=sd_mapping.sid
 
+select first_name ,last_name, siem2.man.sid, siem2.sd_mapping.did from  siem2.man  
+inner join siem2.sd_mapping on man.sid=sd_mapping.sid
+
+
+     
+     
+INSERT INTO siem2.man_1(first_name, last_name, city)
+SELECT first_name, last_name, 'nazmul'
+FROM dblink('host=192.168.122.21 port=5432 user=postgres password=postgres dbname=amigos', 
+'SELECT first_name, last_name from person')
+AS x(
+     first_name VARCHAR, 
+     last_name VARCHAR)
+     
 
 
 
